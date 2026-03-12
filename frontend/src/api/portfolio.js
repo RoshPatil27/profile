@@ -1,4 +1,4 @@
-const BASE_URL = "http://127.0.0.1:5000"; // Make sure this matches your backend
+const BASE_URL = "http://127.0.0.1:8000"; // Make sure this matches your backend
 
 export async function fetchAbout() {
   const res = await fetch(`${BASE_URL}/about`);
