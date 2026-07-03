@@ -17,22 +17,22 @@
   "projects": [
     {
       "title": "Women's Safety App",
-      "tech": "Android • Firebase",
+      "tech": "Android and Firebase",
       "description": "Developed an Android app with emergency alerts, live tracking, and police siren. Integrated emergency contacts for safety."
     },
     {
       "title": "Institutional Management System (QR-Code)",
-      "tech": "ReactJS • Node.js",
+      "tech": "ReactJS and Node.js",
       "description": "Built a QR-code based ID system for campus transactions with a ReactJS UI and Node.js backend."
     },
     {
       "title": "Next Interview Platform",
-      "tech": "ReactJS • Node.js • Express • MongoDB • Clerk • Firebase",
+      "tech": "ReactJS, Node.js, Express, MongoDB, Clerk and Firebase",
       "description": "Implemented learning modules, subscription APIs, and AI-powered interactive learning. Integrated Clerk authentication and TinyMCE editor."
     },
     {
       "title": "Bug Fixing Project",
-      "tech": "Next.js • Couchbase • GraphQL • AWS S3",
+      "tech": "Next.js, Couchbase, GraphQL and AWS S3",
       "description": "Resolved backend and UI bugs, fixed GraphQL query inconsistencies, optimized Couchbase integration, and improved AWS S3 file handling."
     }
   ],
@@ -53,7 +53,7 @@
       {
         "role": "Software Engineer",
         "company": "Digi9 Solution",
-        "period": "June 2024 — Aug 2025",
+        "period": "June 2024 - Aug 2025",
         "details": [
           "Delivered 2 major projects, 1 bug-fixing project, and 1 UI module within a year.",
           "Collaborated with teams to build, optimize, and deploy full-stack apps.",
